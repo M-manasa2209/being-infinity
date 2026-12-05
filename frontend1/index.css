@@ -22,3 +22,18 @@ h1{
     padding:4px;
     margin-bottom: 25px;
 }
+#navbar{
+border-style:solid;
+text-align: center;
+background-color:bisque;
+margin-bottom: 2%;
+color:beige;
+}
+#navbar a{
+    padding:10px;
+    text-decoration: none;
+}
+body{
+    margin:0px;
+
+}
