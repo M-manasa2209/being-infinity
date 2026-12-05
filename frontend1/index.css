@@ -2,3 +2,23 @@
 h1{
     color:blue;
 }
+#card{
+    border-style: solid;
+    width: 350px;
+    text-align: center;
+    border-radius: 40px;
+    overflow: hidden;
+    background-color: bisque;
+    margin-left: auto;
+    margin-right: auto;
+}
+#card img{
+    width:100%;
+    background-color:aquamarine;
+}
+#card button{
+    width: 70%;
+    border-radius: 20px;
+    padding:4px;
+    margin-bottom: 25px;
+}
